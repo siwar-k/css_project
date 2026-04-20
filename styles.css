@@ -1,0 +1,235 @@
+/* Import de la police Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* Style général de la page */
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  background-color: #f5f5f0;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #1a1a2e;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+}
+
+.navbar__logo {
+  font-size: 1.4rem;
+  color: #ffffff;
+  padding: 18px 0;
+}
+
+.navbar__logo span {
+  color: #e94560;
+}
+
+.navbar__links {
+  display: inline-flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar__links li {
+  display: inline;
+}
+
+.navbar__links a {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 20px 18px;
+}
+
+.navbar__links a:hover {
+  color: #e94560;
+}
+
+/* Mise en page des sections */
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 30px;
+}
+
+.section__title {
+  font-size: 2rem;
+  color: #1a1a2e;
+  margin-bottom: 25px;
+}
+
+.section__divider {
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  margin-top: 50px;
+}
+
+/* Section à propos */
+.about {
+  background-color: #ffffff;
+}
+
+.about__inner {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about__photo {
+  width: 220px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 4px solid #e94560;
+}
+
+.about__text p {
+  color: #777777;
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #e94560;
+  color: #ffffff;
+  padding: 10px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background-color: #c73652;
+}
+
+/* Section travaux */
+.work {
+  background-color: #f5f5f0;
+}
+
+.work__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.work__card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+
+.work__card-title {
+  font-weight: 700;
+  padding: 14px 18px;
+  color: #1a1a2e;
+  border-left: 4px solid #e94560;
+}
+
+.work__card video {
+  width: 100%;
+  display: block;
+}
+
+/* Section formations */
+.resume {
+  background-color: #ffffff;
+}
+
+.resume__table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+}
+
+.resume__table th {
+  background-color: #1a1a2e;
+  color: #ffffff;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.resume__table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.year {
+  font-weight: 700;
+  color: #e94560;
+}
+
+/* Section contact */
+.contact {
+  background-color: #f5f5f0;
+}
+
+.contact__form {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 35px;
+  max-width: 550px;
+  margin-top: 30px;
+  border: 1px solid #e0e0e0;
+}
+
+.form__group {
+  margin-bottom: 20px;
+}
+
+.form__group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #1a1a2e;
+}
+
+.form__group input,
+.form__group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+}
+
+.form__group input:focus,
+.form__group textarea:focus {
+  border-color: #e94560;
+  outline: none;
+}
+
+.btn--submit {
+  background-color: #1a1a2e;
+  color: #ffffff;
+  border: none;
+  padding: 11px 28px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn--submit:hover {
+  background-color: #e94560;
+}
+
+/* Footer */
+.footer {
+  background-color: #1a1a2e;
+  color: #aaaaaa;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio de Siwar</title>
+
+  <!-- ÉTAPE 2 : Lien vers le fichier styles.css -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========================
+       NAVBAR
+       ÉTAPE 3 : inline grâce à CSS (.navbar__links, display:inline-flex)
+       ÉTAPE 5 : classes ajoutées
+       ======================== -->
+  <header class="navbar">
+    <div class="navbar__logo">Portfolio de <span>Siwar</span></div>
+    <nav>
+      <!-- ÉTAPE 3 : liste inline via CSS -->
+      <ul class="navbar__links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#work">Travaux</a></li>
+        <li><a href="#resume">Formations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========================
+       SECTION À PROPOS
+       ÉTAPE 5 : classes about, about__inner, about__photo, about__text
+       ======================== -->
+  <section id="about" class="about">
+    <div class="section about">
+      <h2 class="section__title">À propos de moi</h2>
+
+      <div class="about__inner">
+        <img
+          class="about__photo"
+          src="IMG_2028.jpg"
+          alt="Photo de Siwar"
+        >
+
+        <div class="about__text">
+          <h3>Bonjour, je suis <strong>Siwar Khadrani</strong> 👋</h3>
+          <p>Étudiante en <strong>Business Intelligence</strong> à l'université de Carthage.</p>
+          <p>
+            Passionnée par l'analyse de données, le développement web
+            et la création d'applications utiles.
+          </p>
+          <p>
+            J'aime explorer de nouvelles technologies et partager mes connaissances.
+            Dans ce portfolio, vous découvrirez mes projets et réalisations.
+          </p>
+          <!-- ÉTAPE 6 : bouton stylisé -->
+          <a href="#work" class="btn">Voir mes projets →</a>
+        </div>
+      </div>
+
+      <hr class="section__divider">
+    </div>
+  </section>
+
+  <!-- ========================
+       SECTION TRAVAUX
+       ÉTAPE 5 : classes work, work__grid, work__card
+       ======================== -->
+  <section id="work">
+    <div class="section work">
+      <h2 class="section__title">Mes Travaux</h2>
+
+      <div class="work__grid">
+
+        <!-- Carte projet 1 -->
+        <div class="work__card">
+          <p class="work__card-title">Projet Bibliothèque — C#</p>
+          <video width="100%" height="auto" controls>
+            <source src="Présentation maquette.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la lecture vidéo.
+          </video>
+        </div>
+
+        <!-- Carte projet 2 -->
+        <div class="work__card">
+          <p class="work__card-title">Projet Snake — C</p>
+          <video width="100%" height="auto" controls>
+            <source src="Présentation du jeu Snake.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la lecture vidéo.
+          </video>
+        </div>
+
+      </div>
+
+      <hr class="section__divider">
+    </div>
+  </section>
+
+  <!-- ========================
+       SECTION FORMATIONS
+       ÉTAPE 5 : classes resume, resume__table, year
+       ======================== -->
+  <section id="resume">
+    <div class="section resume">
+      <h2 class="section__title">Formations</h2>
+
+      <table class="resume__table">
+        <thead>
+          <tr>
+            <th>Année</th>
+            <th>Diplôme / Cours</th>
+            <th>Établissement</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="year">2026</td>
+            <td>Licence 2 en Business Intelligence</td>
+            <td>Université de Carthage</td>
+          </tr>
+          <tr>
+            <td class="year">2025</td>
+            <td>Licence 1 en Business Intelligence</td>
+            <td>Université de Carthage</td>
+          </tr>
+          <tr>
+            <td class="year">2024</td>
+            <td>Baccalauréat Scientifique</td>
+            <td>Lycée Byrsa</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <hr class="section__divider">
+    </div>
+  </section>
+
+  <!-- ========================
+       SECTION CONTACT
+       ÉTAPE 5 : classes contact, contact__form, form__group
+       ======================== -->
+  <section id="contact">
+    <div class="section contact">
+      <h2 class="section__title">Contact</h2>
+
+      <div class="contact__form">
+
+        <div class="form__group">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom">
+        </div>
+
+        <div class="form__group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Votre email">
+        </div>
+
+        <div class="form__group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Votre message"></textarea>
+        </div>
+
+        <button type="submit" class="btn--submit">Envoyer le message</button>
+      </div>
+
+      <hr class="section__divider">
+    </div>
+  </section>
+
+  <!-- ÉTAPE 6 : Footer décoratif -->
+  <footer class="footer">
+    <p>© 2025 Siwar Khadrani · Université de Carthage</p>
+  </footer>
+
+</body>
+</html>
